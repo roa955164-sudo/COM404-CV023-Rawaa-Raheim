@@ -1,0 +1,41 @@
+{
+  "hog_svm": {
+    "model": "HOG+LinearSVC(C=0.05)",
+    "val_acc": 0.5625,
+    "test_acc": 0.7333333333333333,
+    "test_macro_f1": 0.7321428571428572,
+    "confusion_matrix": [
+      [
+        5,
+        3
+      ],
+      [
+        1,
+        6
+      ]
+    ],
+    "train_sec": 1.55,
+    "inference_ms_per_img": 0.127,
+    "report": "              precision    recall  f1-score   support\n\n         cat     0.8333    0.6250    0.7143         8\n         dog     0.6667    0.8571    0.7500         7\n\n    accuracy                         0.7333        15\n   macro avg     0.7500    0.7411    0.7321        15\nweighted avg     0.7556    0.7333    0.7310        15\n"
+  },
+  "cnn": {
+    "model": "FineTuned-ResNet18(cuda)",
+    "params_m": 11.18,
+    "val_acc": 0.9375,
+    "test_acc": 0.9333333333333333,
+    "test_macro_f1": 0.9333333333333333,
+    "confusion_matrix": [
+      [
+        7,
+        1
+      ],
+      [
+        0,
+        7
+      ]
+    ],
+    "train_sec": 5.01,
+    "inference_ms_per_img": 8.661,
+    "report": "              precision    recall  f1-score   support\n\n         cat     1.0000    0.8750    0.9333         8\n         dog     0.8750    1.0000    0.9333         7\n\n    accuracy                         0.9333        15\n   macro avg     0.9375    0.9375    0.9333        15\nweighted avg     0.9417    0.9333    0.9333        15\n"
+  }
+}
