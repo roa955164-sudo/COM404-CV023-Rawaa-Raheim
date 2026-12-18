@@ -1,4 +1,4 @@
-# COM404 — CV-023: Cat vs Dog with HOG vs Fine-Tuned CNN
+# COM404-CV023-Rawaa-Raheim
 
 **Student:** Rawaa Raheim Abbas Hassan Al-Abadi  
 **Course / ID:** COM404 — CV-023
